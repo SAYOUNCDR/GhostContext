@@ -19,11 +19,11 @@ The project is structured to separate editor UI from context processing:
 
 - **Client Extension:** Built in TypeScript utilizing the VS Code `InlineCompletionItemProvider` API for non-blocking UI rendering.
 - **Context Engine:** Parses the active document and neighboring tabs to construct optimal prompt structures (Prefix + Suffix) for FIM models.
-- **Inference Proxy (Optional Backend):** Compatible with high-performance network runtimes (like Bun or Go) to handle rate-limiting, authentication, and token management for the managed tier.
+- **Inference Proxy (Optional Backend):** Compatible with high-performance network runtimes (ike Bun or Go) to handle rate-limiting, authentication, and token management for the managed tier.
 
 ## Installation (Development)
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/SAYOUNCDR/GhostContext](https://github.com/SAYOUNCDR/GhostContext)
+   git clone https://github.com/SAYOUNCDR/GhostContext.git
    ```
